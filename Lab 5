@@ -1,0 +1,84 @@
+"""
+Program Name: Unit_5_Lab
+Author: Zachary Ostheimer
+Purpose:
+This program rolls two dice, prints the values and total,
+and prints the correct term for the roll. The program
+asks the user if they want to roll again.
+
+Starter Code:
+No starter code was used.
+
+Date: 2026-02-15
+
+"""
+
+import random
+#generates random dice values
+
+print("Dice Rolling Simulator")
+
+again = "y"
+
+while again == "y":
+#determines if program runs again
+
+    die1 = random.randint(1, 6)
+    die2 = random.randint(1, 6)
+    #simulates rolling dice
+
+    total = die1 + die2
+    #calculates total of the dice
+
+    print()
+    print("Die 1:", die1)
+    print("Die 2:", die2)
+    print("Total:", total)
+    #prints dice total
+
+    if die1 == 1 and die2 == 1:
+        print("Term: Snake Eyes")
+
+    elif (die1 == 1 and die2 == 2) or (die1 == 2 and die2 == 1):
+        print("Term: Ace Caught a Deuce")
+
+    elif die1 == 2 and die2 == 2:
+        print("Term: Little Joe from Kokomo")
+
+    elif (die1 == 1 and die2 == 4) or (die1 == 4 and die2 == 1):
+        print("Term: Little Phoebe")
+
+    elif (die1 == 2 and die2 == 3) or (die1 == 3 and die2 == 2):
+        print("Term: Little Phoebe")
+
+    elif die1 == 3 and die2 == 3:
+        print("Term: Jimmy Hicks from the Sticks")
+
+    elif (die1 == 6 and die2 == 1) or (die1 == 1 and die2 == 6):
+        print("Term: Six Ace")
+
+    elif die1 == 4 and die2 == 4:
+        print("Term: Eighter from Decatur")
+
+    elif (die1 == 3 and die2 == 6) or (die1 == 6 and die2 == 3):
+        print("Term: Nina from Pasadena")
+
+    elif (die1 == 4 and die2 == 5) or (die1 == 5 and die2 == 4):
+        print("Term: Nina from Pasadena")
+
+    elif die1 == 5 and die2 == 5:
+        print("Term: Puppy Paws")
+
+    elif (die1 == 6 and die2 == 5) or (die1 == 5 and die2 == 6):
+        print("Term: Six Five no Jive")
+
+    elif die1 == 6 and die2 == 6:
+        print("Term: Boxcars")
+
+    else:
+        print("Term: No given term")
+    #determines what the dice combo should be called to display
+    print()
+    again = input("Roll again? (y/n): ")
+    #asks to continue game
+print("Thanks for playing!")
